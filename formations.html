@@ -247,7 +247,7 @@
           </li>
 
           <li>
-            <a href="index.html#admission" class="nav-link">
+            <a href="admission.html" class="nav-link">
               Admission
             </a>
           </li>
@@ -299,6 +299,29 @@
     </div>
 
   </header>
+
+  <!-- Mobile Navigation Overlay -->
+  <div class="mobile-nav-overlay" id="mobile-nav-overlay">
+    <div class="mobile-menu-container">
+      <ul class="mobile-nav-list">
+        <li><a href="index.html" class="mobile-nav-link">Accueil</a></li>
+        <li><a href="formations.html" class="mobile-nav-link active">Formations</a></li>
+        <li><a href="admission.html" class="mobile-nav-link">Admission</a></li>
+        <li><a href="index.html#parcours" class="mobile-nav-link">Vie étudiante</a></li>
+        <li><a href="index.html#actualites" class="mobile-nav-link">Actualités</a></li>
+        <li><a href="index.html#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+      <button class="btn btn-primary open-admission-modal" style="width: 100%; margin-top: 2rem;">S'inscrire
+        maintenant</button>
+    </div>
+  </div>
+
+  
+
+
+  <!-- =====================================================
+       CONTENU DE LA PAGE
+       ===================================================== -->
 
 
   <!-- =====================================================
@@ -415,7 +438,7 @@
         <div class="formation-info">
             <div>
                 <i class="fas fa-user-graduate"></i>
-                <span><strong>Accès :</strong> 3e à 1re*</span>
+                <span><strong>Accès :</strong> 3e à 1re</span>
             </div>
 
             <div>
@@ -451,7 +474,7 @@
         <div class="formation-info">
             <div>
                 <i class="fas fa-user-graduate"></i>
-                <span><strong>Accès :</strong> Terminale / Bac</span>
+                <span><strong>Accès :</strong> Terminale / BAC</span>
             </div>
 
             <div>
@@ -463,6 +486,10 @@
                 <i class="fas fa-award"></i>
                 <span><strong>Diplôme :</strong> DTS</span>
             </div>
+            <div>
+                <i class="fas fa-graduation-cap"></i>
+                <span><strong>Licence :</strong> 1 an de plus (3 ans au total)</span>
+            </div>
         </div>
         <button type="button" class="btn-postuler open-admission-modal" data-formation="Académique : Assistance de direction">
     <i class="fas fa-paper-plane"></i>
@@ -471,40 +498,7 @@
     </article>
 
 
-    <!-- Formation 3 -->
-    <article class="formation-card">
-        <div class="formation-card-top">
-            <span class="formation-tag">Informatique</span>
-        </div>
-
-        <h4>Maintenance informatique et réseaux</h4>
-
-        <p class="formation-description">
-            Acquérir les bases de la maintenance des ordinateurs,
-            des réseaux et du dépannage informatique.
-        </p>
-
-        <div class="formation-info">
-            <div>
-                <i class="fas fa-user-graduate"></i>
-                <span><strong>Accès :</strong> Selon parcours*</span>
-            </div>
-
-            <div>
-                <i class="fas fa-clock"></i>
-                <span><strong>Durée :</strong> 2 ans</span>
-            </div>
-
-            <div>
-                <i class="fas fa-award"></i>
-                <span><strong>Diplôme :</strong> DT ou DTS selon parcours</span>
-            </div>
-        </div>
-        <button type="button" class="btn-postuler open-admission-modal" data-formation="Académique : Maintenance informatique et réseaux">
-    <i class="fas fa-paper-plane"></i>
-    Postuler
-</button>
-    </article>
+   
 
 
     <!-- Formation 4 -->
@@ -523,7 +517,7 @@
         <div class="formation-info">
             <div>
                 <i class="fas fa-user-graduate"></i>
-                <span><strong>Accès :</strong> Terminale / Bac</span>
+                <span><strong>Accès :</strong> Terminale / BAC</span>
             </div>
 
             <div>
@@ -534,6 +528,10 @@
             <div>
                 <i class="fas fa-award"></i>
                 <span><strong>Diplôme :</strong> DTS</span>
+            </div>
+            <div>
+                <i class="fas fa-graduation-cap"></i>
+                <span><strong>Licence :</strong> 1 an de plus (3 ans au total)</span>
             </div>
         </div>
         <button type="button" class="btn-postuler open-admission-modal" data-formation="Académique : Analyste programmeur">
@@ -559,7 +557,7 @@
         <div class="formation-info">
             <div>
                 <i class="fas fa-user-graduate"></i>
-                <span><strong>Accès :</strong> Terminale / Bac</span>
+                <span><strong>Accès :</strong> Terminale / BAC</span>
             </div>
 
             <div>
@@ -570,6 +568,10 @@
             <div>
                 <i class="fas fa-award"></i>
                 <span><strong>Diplôme :</strong> DTS</span>
+            </div>
+            <div>
+                <i class="fas fa-graduation-cap"></i>
+                <span><strong>Licence :</strong> 1 an de plus (3 ans au total)</span>
             </div>
         </div>
         <button type="button" class="btn-postuler open-admission-modal" data-formation="Académique : Création et gestion de site web">
@@ -595,7 +597,7 @@
         <div class="formation-info">
             <div>
                 <i class="fas fa-user-graduate"></i>
-                <span><strong>Accès :</strong> 3e à 1re*</span>
+                <span><strong>Accès :</strong> 3e à 1re</span>
             </div>
 
             <div>
@@ -631,7 +633,7 @@
         <div class="formation-info">
             <div>
                 <i class="fas fa-user-graduate"></i>
-                <span><strong>Accès :</strong> 3e à 1re*</span>
+                <span><strong>Accès :</strong> 3e à 1re</span>
             </div>
 
             <div>
@@ -667,7 +669,7 @@
         <div class="formation-info">
             <div>
                 <i class="fas fa-user-graduate"></i>
-                <span><strong>Accès :</strong> Terminale / Bac</span>
+                <span><strong>Accès :</strong> Terminale / BAC</span>
             </div>
 
             <div>
@@ -678,6 +680,10 @@
             <div>
                 <i class="fas fa-award"></i>
                 <span><strong>Diplôme :</strong> DTS</span>
+            </div>
+            <div>
+                <i class="fas fa-graduation-cap"></i>
+                <span><strong>Licence :</strong> 1 an de plus (3 ans au total)</span>
             </div>
         </div>
         <button type="button" class="btn-postuler open-admission-modal" data-formation="Académique : DTS Maintenance réseaux">
@@ -716,7 +722,7 @@
             <div class="formation-info">
                 <div>
                     <i class="fas fa-user-graduate"></i>
-                    <span><strong>Accès :</strong> Terminale / Bac</span>
+                    <span><strong>Accès :</strong> Terminale / BAC</span>
                 </div>
                 <div>
                     <i class="fas fa-clock"></i>
@@ -725,6 +731,10 @@
                 <div>
                     <i class="fas fa-award"></i>
                     <span><strong>Diplôme :</strong> DTS</span>
+                </div>
+                <div>
+                    <i class="fas fa-graduation-cap"></i>
+                    <span><strong>Licence :</strong> 1 an de plus (3 ans au total)</span>
                 </div>
             </div>
             <button type="button" class="btn-postuler open-admission-modal" data-formation="Académique : Gestion des ressources humaines">
@@ -749,7 +759,7 @@
             <div class="formation-info">
                 <div>
                     <i class="fas fa-user-graduate"></i>
-                    <span><strong>Accès :</strong> CAP / BEP / Bac / Terminale</span>
+                    <span><strong>Accès :</strong> CAP / BEP / BAC / Terminale</span>
                 </div>
                 <div>
                     <i class="fas fa-clock"></i>
@@ -758,6 +768,10 @@
                 <div>
                     <i class="fas fa-award"></i>
                     <span><strong>Diplôme :</strong> DTS</span>
+                </div>
+                <div>
+                    <i class="fas fa-graduation-cap"></i>
+                    <span><strong>Licence :</strong> 1 an de plus (3 ans au total)</span>
                 </div>
             </div>
             <button type="button" class="btn-postuler open-admission-modal" data-formation="Académique : Assistant de direction">
@@ -782,7 +796,7 @@
             <div class="formation-info">
                 <div>
                     <i class="fas fa-user-graduate"></i>
-                    <span><strong>Accès :</strong> CAP / BEP / Bac / Terminale</span>
+                    <span><strong>Accès :</strong> CAP / BEP / BAC / Terminale</span>
                 </div>
                 <div>
                     <i class="fas fa-clock"></i>
@@ -791,6 +805,10 @@
                 <div>
                     <i class="fas fa-award"></i>
                     <span><strong>Diplôme :</strong> DTS</span>
+                </div>
+                <div>
+                    <i class="fas fa-graduation-cap"></i>
+                    <span><strong>Licence :</strong> 1 an de plus (3 ans au total)</span>
                 </div>
             </div>
             <button type="button" class="btn-postuler open-admission-modal" data-formation="Académique : Comptabilité et gestion des entreprises et des administrations">
@@ -815,7 +833,7 @@
             <div class="formation-info">
                 <div>
                     <i class="fas fa-user-graduate"></i>
-                    <span><strong>Accès :</strong> Terminale / Bac</span>
+                    <span><strong>Accès :</strong> Terminale / BAC</span>
                 </div>
                 <div>
                     <i class="fas fa-clock"></i>
@@ -824,6 +842,10 @@
                 <div>
                     <i class="fas fa-award"></i>
                     <span><strong>Diplôme :</strong> DTS</span>
+                </div>
+                <div>
+                    <i class="fas fa-graduation-cap"></i>
+                    <span><strong>Licence :</strong> 1 an de plus (3 ans au total)</span>
                 </div>
             </div>
             <button type="button" class="btn-postuler open-admission-modal" data-formation="Académique : Gestion des projets">
@@ -1105,7 +1127,7 @@
           <ul class="footer-links">
             <li><a href="index.html"><i class="fa-solid fa-chevron-right"></i> Accueil</a></li>
             <li><a href="formations.html"><i class="fa-solid fa-chevron-right"></i> Nos Formations</a></li>
-            <li><a href="index.html#admission"><i class="fa-solid fa-chevron-right"></i> Conditions d'Admission</a></li>
+            <li><a href="admission.html"><i class="fa-solid fa-chevron-right"></i> Conditions d'Admission</a></li>
             <li><a href="index.html#parcours"><i class="fa-solid fa-chevron-right"></i> Parcours étudiant</a></li>
             <li><a href="index.html#actualites"><i class="fa-solid fa-chevron-right"></i> Actualités</a></li>
           </ul>
@@ -1230,7 +1252,6 @@
               <optgroup label="Formations académiques : Informatique">
                 <option value="Académique : Informatique générale et bureautique">Informatique générale et bureautique</option>
                 <option value="Académique : Assistance de direction">Assistance de direction</option>
-                <option value="Académique : Maintenance informatique et réseaux">Maintenance informatique et réseaux</option>
                 <option value="Académique : Analyste programmeur">Analyste programmeur</option>
                 <option value="Académique : Création et gestion de site web">Création et gestion de site web</option>
                 <option value="Académique : Technicien en bureautique informatique">Technicien en bureautique informatique</option>

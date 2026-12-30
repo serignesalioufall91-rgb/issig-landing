@@ -1,7 +1,7 @@
 # Projet 001 - Site officiel ISSIG
 
 ## Version actuelle
-v1.1.0
+v1.2.0
 
 ## Sprint 1
 - [x] Ajouter la section À propos
@@ -16,7 +16,7 @@ v1.1.0
 - [x] Présélectionner la formation dans le formulaire de candidature
 - [x] Remplacer le catalogue de l'accueil par un aperçu
 - [x] Terminer le pied de page de la page formations
-- [ ] Créer la page admission
+- [x] Créer la page admission
 - [ ] Ajouter les formations de Sciences commerciales (après validation)
 - [ ] Activer le lien de l'actualité IA quand la formation sera disponible
 - [ ] Ajouter les vrais liens des réseaux sociaux

@@ -1,0 +1,29 @@
+/* Page admission : complète style.css (cartes, hero et boutons viennent de là) */
+.admission-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-top: 32px; }
+.admission-actions .btn-outline { color: #FFFFFF; border-color: rgba(255,255,255,.6); }
+.admission-actions .btn-outline:hover { background: #FFFFFF; color: var(--color-primary); }
+
+.steps-section { padding: 5rem 0; }
+.steps-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.step-card { background: var(--color-card-bg); padding: 28px 22px; border-radius: var(--border-radius-md); box-shadow: var(--shadow-md); border-top: 3px solid var(--color-accent); }
+.step-number { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background: var(--color-secondary); color: #FFFFFF; font-weight: 800; margin-bottom: 16px; }
+.step-card h3 { font-family: var(--font-title); font-size: 1.05rem; margin-bottom: 8px; color: var(--color-primary); }
+.step-card p { font-size: .93rem; line-height: 1.6; color: var(--color-text-light); }
+.step-card a { color: var(--color-secondary-dark); text-decoration: underline; }
+
+.admission-note { margin-top: 18px; font-size: .85rem; line-height: 1.5; color: rgba(255,255,255,.65); font-style: italic; }
+
+.brochure-section { padding: 5rem 0; text-align: center; }
+.brochure-icon { font-size: 3rem; color: var(--color-secondary); margin-bottom: 16px; }
+.brochure-section h2 { font-family: var(--font-title); color: var(--color-primary); margin-bottom: 12px; }
+.brochure-section p { max-width: 620px; margin: 0 auto 24px; color: var(--color-text-light); line-height: 1.7; }
+.brochure-section .brochure-contact { margin: 24px auto 0; font-size: .92rem; }
+.brochure-contact a { color: var(--color-secondary-dark); font-weight: 600; }
+
+@media (max-width: 1024px) { .steps-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) {
+  .steps-grid { grid-template-columns: 1fr; }
+  .admission-actions .btn, .brochure-section .btn { width: 100%; justify-content: center; }
+  .admission-section .admission-card { padding: 24px 20px; }
+}
+.page-hero { padding-top: calc(var(--header-height) + 50px); }

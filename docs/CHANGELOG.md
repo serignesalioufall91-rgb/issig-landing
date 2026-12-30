@@ -1,5 +1,14 @@
 # CHANGELOG
 
+## [v1.2.0] - 2026-12-30
+
+- Nouvelle page `admission.html` et brochure d'inscription en PDF
+- Liens « Admission » vers la nouvelle page
+- Licence (1 année après le DTS) ajoutée au catalogue et aux conditions d'accès
+- Retrait de la formation « Maintenance informatique et réseaux » (21 formations)
+- Liste des documents requis adaptée au niveau d'entrée
+- Correction du menu mobile de la page formations
+
 ## [v1.1.0] - 2026-10-29
 
 ### ✨ Ajouts
