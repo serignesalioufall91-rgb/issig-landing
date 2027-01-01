@@ -1,0 +1,20 @@
+/* Page contact : complète style.css */
+.page-hero { padding-top: calc(var(--header-height) + 50px); }
+.contact-section { padding: 4rem 0 5rem; }
+.contact-cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-bottom: 40px; }
+.contact-card { background: var(--color-card-bg); padding: 28px 18px; text-align: center; border-radius: var(--border-radius-md); box-shadow: var(--shadow-md); border-top: 3px solid var(--color-accent); }
+.contact-card-icon { font-size: 1.6rem; color: var(--color-secondary); margin-bottom: 12px; }
+.contact-card h2 { font-family: var(--font-title); font-size: 1.05rem; color: var(--color-primary); margin-bottom: 8px; }
+.contact-card p { font-size: .93rem; line-height: 1.7; color: var(--color-text-light); overflow-wrap: anywhere; }
+.contact-card a { color: var(--color-secondary-dark); font-weight: 600; }
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: start; }
+.contact-box { min-width: 0; background: var(--color-card-bg); padding: 30px; border-radius: var(--border-radius-md); box-shadow: var(--shadow-md); }
+.contact-box h2 { font-family: var(--font-title); font-size: 1.25rem; color: var(--color-primary); margin-bottom: 20px; }
+.contact-box label { display: block; font-size: .9rem; font-weight: 600; margin: 14px 0 6px; }
+.contact-box input, .contact-box textarea { width: 100%; box-sizing: border-box; padding: 12px; border: 1px solid #CBD5E1; border-radius: var(--border-radius-sm); font: inherit; }
+.contact-box input:focus, .contact-box textarea:focus { outline: 2px solid var(--color-secondary); border-color: transparent; }
+.contact-box button { margin-top: 20px; }
+.contact-status { min-height: 1.4em; margin-top: 12px; font-size: .92rem; color: var(--color-secondary-dark); }
+.contact-box iframe { display: block; width: 100%; border-radius: var(--border-radius-sm); }
+@media (max-width: 1024px) { .contact-cards { grid-template-columns: repeat(2, 1fr); } .contact-grid { grid-template-columns: 1fr; } }
+@media (max-width: 600px) { .contact-cards { grid-template-columns: 1fr; } .contact-box { padding: 22px 18px; } }

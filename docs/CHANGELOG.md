@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## [v1.3.0] - 2026-12-31
+
+- Nouvelle page `contact.html` : coordonnées, horaires, formulaire et carte
+- Liens « Contact » du menu vers la nouvelle page
+
 ## [v1.2.0] - 2026-12-30
 
 - Nouvelle page `admission.html` et brochure d'inscription en PDF

@@ -337,5 +337,38 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+
+  // ==========================================================================
+  // FORMULAIRE DE CONTACT (page contact.html)
+  // ==========================================================================
+  const contactForm = document.getElementById('contact-form');
+
+  if (contactForm) {
+    const status = document.getElementById('contact-status');
+    const button = contactForm.querySelector('button[type="submit"]');
+
+    contactForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      button.disabled = true;
+      status.textContent = 'Envoi en cours...';
+
+      try {
+        const response = await fetch(contactForm.action, {
+          method: 'POST',
+          body: new FormData(contactForm),
+          headers: { 'Accept': 'application/json' }
+        });
+        if (!response.ok) throw new Error();
+        contactForm.reset();
+        status.textContent = 'Merci ! Votre message a bien été envoyé.';
+      } catch (error) {
+        status.textContent = "L'envoi a échoué. Réessayez ou appelez le 33 950 62 66.";
+      } finally {
+        button.disabled = false;
+      }
     });
+  }
+
+
+});
 
